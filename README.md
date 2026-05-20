@@ -8,17 +8,20 @@ Je suis un développeur passionné par la création d'applications web et la ré
 
 ### Backend
 - **Python** (Django, Django REST Framework)
-- **TypeScript**
+- **TypeScript** (Nestjs, Next.js)
 
 ### Frontend
 - **JavaScript** & **TypeScript**
 - **React**
 - **HTML/CSS**
+- **Next.js**
 
 ### Outils & Technologies
 - Git & GitHub
 - API REST
 - Gestion de bases de données
+- Prisma
+- Docker
 
 ---
 
